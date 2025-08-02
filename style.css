@@ -1,0 +1,99 @@
+body {
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+    background-color: #1c1b1b;
+    color: #252525;
+    margin: 0;
+    padding: 20px;
+}
+
+.title {
+    font-size: 2.5em;
+    color: #4caf50;
+    margin: 40px 0 20px 0;
+}
+
+.carousel {
+    position: relative;
+    width: 600px;
+    margin: 20px auto;
+    border-radius: 15px;
+    overflow: hidden;
+    background: #1c1b1b;
+    box-shadow: 0 0 15px rgba(255,255,255,0.1),
+                0 8px 16px rgba(0,0,0,0.5);
+    border: 2px solid rgba(255,255,255,0.2);
+}
+
+.carousel img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+    box-shadow: insert 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+button {
+    padding: 12px 24px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #2e86de;
+    color: white;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background-color: #1e6fd3;
+    transform: translateY(-2px);
+}
+
+#prevBtn, #nextBtn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.2);
+    
+    font-size: 24px;
+    border-radius: 50%;
+    padding: 10px;
+}
+
+#prevBtn:hover, #nextBtn:hover {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+#prevBtn {
+    left: 10px;
+}
+
+#nextBtn {
+    right: 10px;
+}
+
+.joke-section {
+    margin-top: 50px;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 30px;
+    border-radius: 12px;
+    width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.1);
+}
+.joke-section h2{
+    color: #ffffff;
+}
+.joke-section p{
+    color: #dddddd;
+}
+#jokeBtn {
+    background-color: #27ae60;
+}
+
+#jokeBtn:hover {
+    background-color: #1e6fd3;
+}
